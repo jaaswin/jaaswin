@@ -9,9 +9,9 @@
 
 🔧**Experience:** Embedded Systems, IoT, Microcontrollers
 
-📚 **Learning:** Verilog HDL & RTL Verification
+📚 **Learning:** Verilog HDL & RTL - Design & Verification
 
-🏆**Achievement:** Selected for SIH 2026 through the internal hackathon
+🏆**Achievement:** Shortlisted for Edveon VLSI Industry Boot Camp & SIH 2026 Internal Hackathon Selection 
 
 🏢 **Internship:** IIT Madras, Centre for Computing Resources
 
