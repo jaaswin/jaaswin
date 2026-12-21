@@ -11,7 +11,7 @@
 
 📚 **Learning:** Verilog HDL & RTL - Design & Verification
 
-🏆**Achievement:** Shortlisted for Edveon VLSI Industry Boot Camp & SIH 2026 Internal Hackathon Selection 
+🏆**Achievement:** Shortlisted for **Edveon VLSI Industry Boot Camp** & SIH 2026 Internal Hackathon Selection 
 
 🏢 **Internship:** IIT Madras, Centre for Computing Resources
 
