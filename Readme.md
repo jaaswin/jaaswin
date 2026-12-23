@@ -13,7 +13,7 @@
 
 🏆**Achievement:** Shortlisted for **Edveon VLSI Industry Boot Camp** & SIH 2026 Internal Hackathon Selection 
 
-🏢 **Internship:** IIT Madras, Centre for Computing Resources
+🏢 **Target** Edveon Technology.
 
 
 
